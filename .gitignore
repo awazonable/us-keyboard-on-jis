@@ -1,0 +1,5 @@
+# PC ごとの設定（テンプレートは UsOnJis.example.ini）
+src/UsOnJis.ini
+# コンパイル済み
+*.exe
+__pycache__/
